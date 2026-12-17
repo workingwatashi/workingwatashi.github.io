@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ananya Y Bangera | Resume</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">AYB</span>
+      <span class="logo-name">Ananya Y Bangera</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#projects">Projects</a>
+      <a class="active" href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+    </nav>
+
+    <button class="theme-button" id="themeButton" type="button">
+      Dark mode
+    </button>
+  </header>
+
+  <main class="resume-viewer-layout">
+    <aside class="contact-card">
+      <h1>Contact</h1>
+
+      <h2>Email</h2>
+      <p>
+        <a href="mailto:bangeray2006ananya@gmail.com">
+          bangeray2006ananya@gmail.com
+        </a>
+      </p>
+
+      <h2>GitHub</h2>
+      <p>
+        <a href="https://github.com/workingwatashi"
+           target="_blank"
+           rel="noopener noreferrer">
+          workingwatashi
+        </a>
+      </p>
+
+      <h2>Location</h2>
+      <p>Udupi, India</p>
+    </aside>
+
+    <section class="pdf-card">
+      <div class="pdf-card-header">
+        <h2>Resume PDF</h2>
+
+        <!-- This path should match the PDF's folder and filename -->
+        <a class="download-button" href="assets/resume.pdf" download>
+          Download PDF
+        </a>
+      </div>
+
+      <!-- Displays the PDF stored in the assets folder -->
+      <iframe
+        class="pdf-frame"
+        src="assets/resume.pdf"
+        title="Ananya Y Bangera's resume">
+      </iframe>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Ananya Y Bangera</p>
+  </footer>
+</body>
+</html>

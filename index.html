@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananya Y Bangera | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">AYB</span>
+      <span class="logo-name">Ananya Y Bangera</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+    </nav>
+
+    <button class="theme-button" id="themeButton" type="button">
+      Dark mode
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO MY PERSONAL WEBSITE</p>
+
+        <h1>Hello, I'm<br><span class="accent">Ananya Y Bangera.</span></h1>
+
+        <p class="hero-role">CSE Student · Python & Flask Developer</p>
+
+        <p class="hero-description">
+          I build full-stack web applications using Python, Flask, MySQL, and
+          JavaScript, and enjoy exploring practical ideas like privacy-focused
+          computer vision and real-time routing.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects</a>
+          <a class="button button-secondary" href="resume.html">View my resume</a>
+          <a class="button button-secondary" href="biodata.html">View my bio-data</a>
+        </div>
+      </div>
+
+      <aside class="profile-card">
+        <span class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          Open to Internships
+        </span>
+
+        <!-- Replace this div with <img src="photo.jpg" alt="Ananya Y Bangera"> when ready -->
+        <div class="profile-placeholder" aria-label="Profile photo placeholder">
+          AYB
+        </div>
+
+        <h2>Ananya Y Bangera</h2>
+        <p>Computer Science & Engineering</p>
+        <p class="muted">Udupi, India</p>
+
+        <div class="quick-links" aria-label="Social links">
+          <a href="https://github.com/workingwatashi" target="_blank" rel="noopener">GitHub ↗</a>
+          <!-- Replace # with your actual LinkedIn URL when ready -->
+          <a href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="mailto:bangeray2006ananya@gmail.com">Email</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="content-section">
+      <div class="section-heading">
+        <p class="eyebrow">A QUICK INTRODUCTION</p>
+        <h2>About me</h2>
+      </div>
+
+      <p class="intro-text">
+        I am a Computer Science and Engineering student who learns best by
+        building. From face-blurring privacy streams with OpenCV to attendance
+        management and daily task tools, I enjoy turning everyday problems into
+        clean, working software while strengthening my skills in teamwork and
+        system design.
+      </p>
+    </section>
+
+    <section class="highlight-grid" aria-label="Profile highlights">
+      <article class="highlight-card">
+        <span class="card-number">01</span>
+        <h3>Education</h3>
+        <p>B.E. in Computer Science and Engineering</p>
+      </article>
+
+      <article class="highlight-card">
+        <span class="card-number">02</span>
+        <h3>Core Stack</h3>
+        <p>Python · Flask · HTML/CSS · JavaScript · MySQL · SQLite</p>
+      </article>
+
+      <article class="highlight-card">
+        <span class="card-number">03</span>
+        <h3>Contact</h3>
+        <p>
+          <a href="mailto:bangeray2006ananya@gmail.com">bangeray2006ananya@gmail.com</a>
+        </p>
+        <button class="copy-email-btn" id="copyEmailBtn" type="button">
+          Copy email
+        </button>
+      </article>
+    </section>
+
+    <section class="content-section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>ConsentCam</h3>
+          <p>
+            Privacy-focused live streaming prototype that automatically blurs
+            faces unless the individual grants consent via QR/link access.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">SQLite</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h3>Student Attendance System</h3>
+          <p>
+            Web app for teacher login and attendance tracking with relational
+            tables for students, courses, classes, and attendance reports.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">MySQL</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h3>To-do List Daymark</h3>
+          <p>
+            Daily task manager that lets users create, rename, modify, and set
+            deadlines for tasks, complete with a notification feature.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h3>ClearPath</h3>
+          <p>
+            Real-time ambulance fastest-route finder concept designed to reduce
+            emergency response times to patients and hospitals.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">Flask-SocketIO</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      © 2026 Ananya Y Bangera ·
+      <a href="https://github.com/workingwatashi" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </footer>
+
+  <!-- Copy email button behavior -->
+  <script>
+    const copyBtn = document.getElementById("copyEmailBtn");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", () => {
+        navigator.clipboard.writeText("bangeray2006ananya@gmail.com").then(() => {
+          copyBtn.textContent = "Copied!";
+          setTimeout(() => {
+            copyBtn.textContent = "Copy email";
+          }, 2000);
+        });
+      });
+    }
+  </script>
+</body>
+</html>
